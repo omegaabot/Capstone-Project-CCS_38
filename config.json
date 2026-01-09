@@ -1,0 +1,11 @@
+{
+  "threshold_f1": 0.42,
+  "val_f1": 0.91,
+
+  "threshold_acc": 0.47,
+  "val_acc": 0.90,
+
+  "threshold_recall97": 0.36,
+
+  "note": "Thresholds are tuned for improving REAL recall while maintaining strong FAKE recall. These values are suitable for your current model performance (AUC=0.9565, accuracy=0.8887)."
+}
